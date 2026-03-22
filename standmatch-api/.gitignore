@@ -1,0 +1,31 @@
+# Dépendances
+node_modules/
+dist/
+
+# Variables d'environnement — NE JAMAIS COMMITTER
+.env
+.env.local
+.env.production
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Tests
+coverage/
+
+# TypeORM migrations générées
+src/migrations/
